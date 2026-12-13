@@ -1,0 +1,170 @@
+
+:root {
+  --bg: #0b1220;
+  --panel: #121d30;
+  --border: #26364d;
+  --text: #edf3fb;
+  --muted: #8da1ba;
+  --accent: #55c2a5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.status, .eyebrow {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.container {
+  width: min(1100px, 88%);
+  margin: 50px auto;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 54px);
+  margin: 12px 0;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.subtitle, .metric span {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.notice {
+  background: #392d17;
+  color: #ffd27c;
+  border: 1px solid #6b5123;
+  padding: 13px;
+  margin: 30px 0;
+  border-radius: 8px;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.metric, .panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.metric p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.metric h2 {
+  font-size: 32px;
+  color: var(--accent);
+  margin: 12px 0;
+}
+
+.panel {
+  margin-top: 20px;
+}
+
+.chart {
+  height: 180px;
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  padding: 20px 0 0;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #277e78, #55c2a5);
+  border-radius: 6px 6px 0 0;
+  min-width: 12px;
+  position: relative;
+}
+
+.bar span {
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+  text-align: left;
+}
+
+th, td {
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+th {
+  color: var(--accent);
+}
+
+footer {
+  color: var(--muted);
+  text-align: center;
+  padding: 40px 0;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    margin: 30px auto;
+  }
+
+  .header {
+    padding: 18px 6%;
+  }
+}
